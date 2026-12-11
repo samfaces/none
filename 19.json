@@ -1,5 +1,20 @@
 {"items":[
 {
+"id":"p23",
+"titulo":"Bohemian Rhapsody: La historia de Freddie Mercury",
+"tipo":"Pelicula",
+"imdb":"tt1727824",
+"descripcion":"La historia de la legendaria banda de rock Queen y su cantante principal, Freddie Mercury, y los eventos que llevaron a su famoso concierto en Live Aid en 1985.",
+"portada":"https://image.tmdb.org/t/p/original/gk6IErM0acV6HJRwKZy8ecBoddc.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/7mmXWuBeNJiBO0NIOUWOuFve4Tb.jpg",
+"logo":"https://image.tmdb.org/t/p/original/sz14KDMes6nZ3KFIyji0z4Dfoii.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":true,
+"opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-8bocxo8grx5y.html"}]
+},
+{
 "id":"p22",
 "titulo":"Resident Evil: Noche cero",
 "tipo":"Pelicula",

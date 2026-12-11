@@ -11,7 +11,7 @@
 "color":"",
 "preview":"",
 "extra":false,
-"destacado":true,
+"destacado":false,
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-8bocxo8grx5y.html"}]
 },
 {
@@ -219,7 +219,7 @@
 "color":"",
 "preview":"",
 "extra": false,
-"destacado":true,
+"destacado":false,
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-h722x3oht3cn.html"}]
 },
 {
@@ -445,7 +445,7 @@
 "logo":"https://image.tmdb.org/t/p/original/is9LO2rtFM2T43XOYw2HGQ2ECo2.png",
 "color":"",
 "preview":"",
-"extra":true,
+"extra":false,
 "destacado":true,
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-m62pdrnlvwpw.html"}]},
 
@@ -460,7 +460,7 @@
 "logo":"https://image.tmdb.org/t/p/original/g4YvZOWYmissloGtaVAeWybkPct.png",
 "color":"",
 "preview":"",
-"extra":true,
+"extra":false,
 "destacado":true,
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-ymt48z3cajt0.html"}]},
 

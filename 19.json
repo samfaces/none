@@ -1,5 +1,20 @@
 {"items":[
 {
+"id":"p21",
+"titulo":"Clayface",
+"tipo":"Pelicula",
+"imdb":"tt34890576",
+"descripcion":"La estrella emergente de Hollywood Matt Hagen desciende a un horrible monstruo lleno de venganza cuando la ambición científica lo quita de su identidad y humanidad.",
+"portada":"https://image.tmdb.org/t/p/original/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/gPdyPwpnZHOLhOVDwATsDhiD5ca.jpg",
+"logo":"https://image.tmdb.org/t/p/original/1wcWF3AP34jmie9TywT22IxNVEW.png",
+"color":"",
+"preview":"",
+"extra": false,
+"destacado":false,
+"opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-snbp116qwmhw.html"}]
+},
+{
 "id":"p20",
 "titulo":"Perfectos mentirosos",
 "tipo":"Pelicula",

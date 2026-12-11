@@ -1,5 +1,20 @@
 {"items":[
 {
+"id":"p22",
+"titulo":"Resident Evil: Noche cero",
+"tipo":"Pelicula",
+"imdb":"tt35538033",
+"descripcion":"Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+"portada":"https://image.tmdb.org/t/p/original/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/tOLGgDfKC2tCfANk6BgxW06yaQ1.jpg",
+"logo":"https://image.tmdb.org/t/p/original/2bClDmhFrVRCYjA7F2nKr2T7B6Z.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":true,
+"opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-pqtkmxz2zbsd.html"}]
+},
+{
 "id":"p21",
 "titulo":"Clayface",
 "tipo":"Pelicula",
@@ -7,11 +22,11 @@
 "descripcion":"La estrella emergente de Hollywood Matt Hagen desciende a un horrible monstruo lleno de venganza cuando la ambición científica lo quita de su identidad y humanidad.",
 "portada":"https://image.tmdb.org/t/p/original/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
 "fondo":"https://image.tmdb.org/t/p/original/gPdyPwpnZHOLhOVDwATsDhiD5ca.jpg",
-"logo":"https://image.tmdb.org/t/p/original/1wcWF3AP34jmie9TywT22IxNVEW.png",
+"logo":"https://image.tmdb.org/t/p/original/meBDZayvefzGzr7DjONlBQido5t.png",
 "color":"",
 "preview":"",
-"extra": false,
-"destacado":false,
+"extra":false,
+"destacado":true,
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-snbp116qwmhw.html"}]
 },
 {

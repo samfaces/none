@@ -820,9 +820,8 @@
 "clasificacion":"LIVE",
 "descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
 "portada":"https://placehold.co/500x1200/CC0000/FFFFFF/png?text=ESPN&font=poppins",
-"fondo": "",
+"fondo": "#CC0000",
 "logo":"",
-"color":"#D986AB",
 "opciones":[{"nombre":"LA HD","url":"https://la18hd.su/vivo/canales.php?stream=espn"}]}
 
 ]}

@@ -786,8 +786,32 @@
 "fondo":"https://image.tmdb.org/t/p/original/51rcTKFcdxcIc5umcVrwAUqCtGQ.jpg",
 "logo": "https://image.tmdb.org/t/p/original/s6cRjxqYXuICyGNwWZW0vCdVFWc.png",
 "destacado":true,
-"opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-n74ixjw4gkhz.html"}]},
-
+"opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-n74ixjw4gkhz.html"}]
+},
+{
+"id":"c3",
+"titulo":"Liga 1 Max",
+"tipo":"Canal",
+"generos":["Deporte"],
+"clasificacion":"LIVE",
+"descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
+"portada":"https://placehold.co/500x1200/E30613/FFFFFF/png?text=L1&font=poppins",
+"fondo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wxDrljPOBrQrUqTyKHyUzRXnKB2EGK1SH0j6OE02rc0XIGIdFa0Z5Zjs&s=10",
+"logo":"",
+"opciones":[{"nombre":"LA HD","url":"https://streamtp99a.sbs/global1.php?stream=liga1max"}]
+},
+{
+"id":"c2",
+"titulo":"DSports",
+"tipo":"Canal",
+"generos":["Deporte"],
+"clasificacion":"LIVE",
+"descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
+"portada":"https://placehold.co/500x1200/009ADF/FFFFFF/png?text=DS&font=poppins",
+"fondo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wxDrljPOBrQrUqTyKHyUzRXnKB2EGK1SH0j6OE02rc0XIGIdFa0Z5Zjs&s=10",
+"logo":"",
+"opciones":[{"nombre":"LA HD","url":"https://streamtp99a.sbs/global1.php?stream=dsports"}]
+},
 {
 "id":"c1",
 "titulo":"ESPN",

@@ -33,7 +33,7 @@
 },
 {
 "id": "p32",
-"titulo": "La Momia de Lee Cronin",
+"titulo": ["La Momia de Lee Cronin","La posesión de la Momia"],
 "tipo":"Pelicula",
 "imdb":"tt32612507",
 "descripcion":"La joven hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia rota se sorprende cuando ella regresa con ellos, mientras lo que debería ser una reunión alegre se convierte en una pesadilla viviente.",

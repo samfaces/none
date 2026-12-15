@@ -796,7 +796,7 @@
 "clasificacion":"LIVE",
 "descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
 "portada":"https://placehold.co/500x1200/E30613/FFFFFF/png?text=L1&font=poppins",
-"fondo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wxDrljPOBrQrUqTyKHyUzRXnKB2EGK1SH0j6OE02rc0XIGIdFa0Z5Zjs&s=10",
+"fondo": "https://placehold.co/2100x1200/E30613/E30613",
 "logo":"",
 "opciones":[{"nombre":"LA HD","url":"https://streamtp99a.sbs/global1.php?stream=liga1max"}]
 },
@@ -808,7 +808,7 @@
 "clasificacion":"LIVE",
 "descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
 "portada":"https://placehold.co/500x1200/009ADF/FFFFFF/png?text=DS&font=poppins",
-"fondo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wxDrljPOBrQrUqTyKHyUzRXnKB2EGK1SH0j6OE02rc0XIGIdFa0Z5Zjs&s=10",
+"fondo": "https://placehold.co/2100x1200/009ADF/009ADF",
 "logo":"",
 "opciones":[{"nombre":"LA HD","url":"https://streamtp99a.sbs/global1.php?stream=dsports"}]
 },
@@ -820,7 +820,7 @@
 "clasificacion":"LIVE",
 "descripcion":"Transmite en vivo las ligas y torneos más importantes del planeta, incluyendo el fútbol internacional, la NBA, la NFL, la MLB, tenis de Grand Slam y automovilismo.",
 "portada":"https://placehold.co/500x1200/CC0000/FFFFFF/png?text=ESPN&font=poppins",
-"fondo": "#https://placehold.co/2100x1200/CC0000/CC0000",
+"fondo": "https://placehold.co/2100x1200/CC0000/CC0000",
 "logo":"",
 "opciones":[{"nombre":"LA HD","url":"https://la18hd.su/vivo/canales.php?stream=espn"}]}
 

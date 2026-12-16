@@ -1,5 +1,35 @@
 {"items":[
 {
+"id": "p47-1",
+"titulo": "Transformers: La venganza de los caídos",
+"tipo":"Pelicula",
+"imdb":"tt1055369",
+"descripcion":"Dos años después de derrotar a los Decepticons, las vidas de Sam y los Autobots han cambiado mucho. Mientras Sam se prepara para ir a la universidad, sus amigos robots se han integrado en una fuerza de élite que captura a enemigos renegados. Pero todo cambia con la llegada de un malvado enemigo que, con un enrevesado plan, planea un nuevo alzamiento de los Decepticons. La humanidad vuelve a estar en peligro, y Sam y los Autobots tendrán que formar una vez más equipo para salvarla.",
+"portada":"https://image.tmdb.org/t/p/original/nXJhfm8SNwnRfRNy7wJSfqNJ4lO.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/s84HXIAbH69PVTymC2lAWEVwCVt.jpg",
+"logo":"https://image.tmdb.org/t/p/original/fn6hnhfpt87sXee2106oJrGG1qS.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-6ibztewnm9nn.html"}]
+},
+{
+"id": "p47",
+"titulo": "Transformers",
+"tipo":"Pelicula",
+"imdb":"tt0418279",
+"descripcion":"El joven adolescente Sam Witwicky se ve envuelto en la antigua lucha entre dos facciones extraterrestres de robots transformables: los heroicos Autobots y los malvados Decepticons. Sam tiene la clave para acceder a un poder inimaginable y los Decepticons no se detendrán ante nada para recuperarla.",
+"portada":"https://image.tmdb.org/t/p/original/jNZOozjyWKC0jTTvpZ3KOobGcED.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/bk0YcIMk9NNMcAiXgOMXHngCHp6.jpg",
+"logo":"https://image.tmdb.org/t/p/original/ozzvPYVLxYwXgspOrF5CyDP2A8S.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-r81sswtldhkj.html"}]
+},
+{
 "id": "p46",
 "titulo": "Pokémon la pelicula: Los secretos de la selva",
 "tipo":"Pelicula",
@@ -19,6 +49,7 @@
 "titulo": "Pokémon la pelicula: El poder de todos",
 "tipo":"Pelicula",
 "imdb":"tt8108230",
+"clasificacion":"A",
 "descripcion":"Ash conoce a cinco residentes que se unen para salvar el día cuando una serie de amenazas ponen en peligro el Festival del Viento anual y a toda la población de su ciudad natal, Fula City.",
 "portada":"https://image.tmdb.org/t/p/original/mU7ECN4U4e5pLk5XyLZzDw6HJyi.jpg",
 "fondo":"https://image.tmdb.org/t/p/original/3MWPzr7KrXddrdfKiHXHIvOJuI5.jpg",

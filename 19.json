@@ -1,5 +1,20 @@
 {"items":[
 {
+"id": "p44",
+"titulo": "La hipótesis del amor",
+"tipo":"Pelicula",
+"imdb":"tt22526100",
+"descripcion":"Basada en el éxito del New York Times, La hipótesis del amor sigue a Olive, una estudiante de doctorado que besa por impulso al profesor más intimidante del departamento, Adam Carlsen. Ambos necesitan fingir que están en una relación y comienzan un experimento de química que podría resultar en amor.",
+"portada":"https://image.tmdb.org/t/p/original/ylrSdW6fZYwaInYH6WAqvIEnSiV.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/bH7NRrmO8FyKV7YMGM5jPLPm3tP.jpg",
+"logo":"https://image.tmdb.org/t/p/original/oZmd0fSmGcDsKubkdyOkbonYyAN.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-d15lpnn0c64w.html"}]
+},
+{
 "id": "p43",
 "titulo": "Tenzing: Conquistando el Everest",
 "tipo":"Pelicula",

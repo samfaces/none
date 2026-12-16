@@ -522,26 +522,6 @@
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-q0siugndjwh2.html"}]
 },
 {
-"id":"s1",
-"titulo":"Dragon Ball Super: Beerus",
-"clasificacion":"PG",
-"descripcion": "Edición mejorada de Dragon Ball Super que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
-"destacado": false,
-"tipo":"Serie",
-"imdb": "tt39395275",
-"logo": "https://image.tmdb.org/t/p/original/aFlyMKCE5hAR0OyUSMSbihFHgif.png",
-"fondo": "https://image.tmdb.org/t/p/original/8QA5wsfCIBKzXA9SLZyhWfThKjy.jpg",
-"portada":"https://image.tmdb.org/t/p/original/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
-"temporadas":[
-    {"nombre":"Temporada 1","episodios":[
-            {"titulo":"La llegada de Beerus","opciones":[{"url":"https://vimeos.net/embed-0qdi57h85dsw.html"}]},
-            {"titulo":"El poder del Super Saiyajin God","opciones":[{"url":"https://vimeos.net/embed-eeoim3jwfwqr.html"}]},
-            {"titulo":"Proximamente","opciones":[{"url":""}]}
-    ]}
-]
-},
-
-{
 "id":"p13",
 "titulo":"Bob Esponja: Feliz Navidad, Sr. Plankton",
 "tipo":"Pelicula",

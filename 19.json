@@ -1004,4 +1004,25 @@
 "logo":"",
 "opciones":[{"nombre":"LA HD","url":"https://la18hd.su/vivo/canales.php?stream=espn"}]}
 
-]}
+],
+
+
+
+"especiales": [
+    {
+      "id": "ES1",
+      "titulo": "Especial ES1",
+      "fondo": "https://tu-imagen-de-fondo.jpg",
+      "posicion": 1
+    },
+    {
+      "id": "P1",
+      "titulo": "Películas Premium",
+      "fondo": "#1a1a2e",
+      "posicion": 3
+    }
+  ]
+
+
+
+}

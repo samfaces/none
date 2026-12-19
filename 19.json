@@ -5,7 +5,7 @@
 "tipo":"Película",
 "imdb":"tt27419420",
 "descripcion":"",
-"portada":"https://image.tmdb.org/t/p/original/7kSmC6A6BYkb28VpF84reoCbVjw.jpg",
+"portada":"",
 "fondo":"",
 "logo":"",
 "color":"",
@@ -90,7 +90,7 @@
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-6ibztewnm9nn.html"}]
 },
 {
-"id": "p47",
+"id": "p47-0",
 "titulo": "Transformers",
 "tipo":"Película",
 "imdb":"tt0418279",
@@ -413,7 +413,7 @@
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-d6hjaoav3f07.html"}]
 },
 {
-"id": "p24",
+"id": "p24-0",
 "titulo": "Crepúsculo",
 "tipo":"Película",
 "imdb":"tt1099212",
@@ -873,7 +873,7 @@
 "opciones":[{"nombre":"OP HD","url":"https://vimeos.net/embed-ctm2ebb4ij26.html"}]},
 
 {
-"id":"p6",
+"id":"p6-0",
 "titulo":"Los Juegos del Hambre",
 "tipo":"Película",
 "imdb":"tt1392170",

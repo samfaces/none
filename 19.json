@@ -2,7 +2,7 @@
 {
 "id": "p47-5",
 "titulo": "Transformers: El despertar de las bestias",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt5090568",
 "descripcion":"Una aventura alrededor del mundo con los Autobots que introducirá una nueva facción de Transformers - los Maximals - en la batalla existente en la Tierra entre Autobots y Decepticons.",
 "portada":"https://image.tmdb.org/t/p/original/7kSmC6A6BYkb28VpF84reoCbVjw.jpg",
@@ -17,7 +17,7 @@
 {
 "id": "p47-4",
 "titulo": "Transformers: El último caballero",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt3371366",
 "descripcion":"Una amenaza mortal de la historia de la Tierra reaparece y se desata una búsqueda de un artefacto perdido entre Autobots y Decepticons, mientras que Optimus Prime se encuentra con su creador en el espacio.",
 "portada":"https://image.tmdb.org/t/p/original/Apg47LWpZgGgOlwg4tCGUwCcyJ3.jpg",
@@ -32,7 +32,7 @@
 {
 "id": "p47-3",
 "titulo": "Transformers: La Era de la Extinción",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt2109248",
 "descripcion":"Han pasado 4 años desde la tragedia de Chicago y la humanidad sigue reparando los destrozos, pero tanto los Autobots como los Decepticons han desaparecido de la faz de la Tierra. Ahora el Gobierno de los Estados Unidos está utilizando la tecnología rescatada en el asedio de Chicago para desarrollar sus propios Transformers. Al frente del proyecto está Joshua Joyce, un arrogante diseñador que piensa que los Autobots son “basura tecnológica” y se cree capaz de fabricar unos robots infinitamente más avanzados.",
 "portada":"https://image.tmdb.org/t/p/original/pdw0BIFMSrQrHAlHfPzWRkfYA8M.jpg",
@@ -47,7 +47,7 @@
 {
 "id": "p47-2",
 "titulo": "Transformers: El lado oscuro de la luna",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1399103",
 "descripcion":"Los Autobots y los Decepticons se ven envueltos en una peligrosa carrera espacial en la Tierra entre los EE. UU. y Rusia, donde un acontecimiento amenaza con provocar una guerra tan grande que ni los propios transformers puede que sean capaces de salvar nuestro planeta. Y una vez más, como casi siempre, Sam Witwicky se encuentra involuntariamente en medio del conflicto.",
 "portada":"https://image.tmdb.org/t/p/original/28YlCLrFhONteYSs9hKjD1Km0Cj.jpg",
@@ -62,7 +62,7 @@
 {
 "id": "p47-1",
 "titulo": "Transformers: La venganza de los caídos",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1055369",
 "descripcion":"Dos años después de derrotar a los Decepticons, las vidas de Sam y los Autobots han cambiado mucho. Mientras Sam se prepara para ir a la universidad, sus amigos robots se han integrado en una fuerza de élite que captura a enemigos renegados. Pero todo cambia con la llegada de un malvado enemigo que, con un enrevesado plan, planea un nuevo alzamiento de los Decepticons. La humanidad vuelve a estar en peligro, y Sam y los Autobots tendrán que formar una vez más equipo para salvarla.",
 "portada":"https://image.tmdb.org/t/p/original/n3mNU506iQAAPqWGYCrxeUEN9xV.jpg",
@@ -77,7 +77,7 @@
 {
 "id": "p47",
 "titulo": "Transformers",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0418279",
 "descripcion":"El joven adolescente Sam Witwicky se ve envuelto en la antigua lucha entre dos facciones extraterrestres de robots transformables: los heroicos Autobots y los malvados Decepticons. Sam tiene la clave para acceder a un poder inimaginable y los Decepticons no se detendrán ante nada para recuperarla.",
 "portada":"https://image.tmdb.org/t/p/original/jNZOozjyWKC0jTTvpZ3KOobGcED.jpg",
@@ -91,8 +91,8 @@
 },
 {
 "id": "p46",
-"titulo": "Pokémon la pelicula: Los secretos de la selva",
-"tipo":"Pelicula",
+"titulo": "Pokémon la Película: Los secretos de la selva",
+"tipo":"Película",
 "imdb":"tt11819890",
 "descripcion":"La historia de Koko, un niño pequeño criado por Pokémon, y la creación de un nuevo vínculo entre humanos y Pokémon.",
 "portada":"https://image.tmdb.org/t/p/original/r6FMNFl4mAnwFC5vgAGi2acmQlC.jpg",
@@ -106,8 +106,8 @@
 },
 {
 "id": "p45",
-"titulo": "Pokémon la pelicula: El poder de todos",
-"tipo":"Pelicula",
+"titulo": "Pokémon la Película: El poder de todos",
+"tipo":"Película",
 "imdb":"tt8108230",
 "clasificacion":"A",
 "descripcion":"Ash conoce a cinco residentes que se unen para salvar el día cuando una serie de amenazas ponen en peligro el Festival del Viento anual y a toda la población de su ciudad natal, Fula City.",
@@ -123,7 +123,7 @@
 {
 "id": "p44",
 "titulo": "La hipótesis del amor",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt22526100",
 "descripcion":"Basada en el éxito del New York Times, La hipótesis del amor sigue a Olive, una estudiante de doctorado que besa por impulso al profesor más intimidante del departamento, Adam Carlsen. Ambos necesitan fingir que están en una relación y comienzan un experimento de química que podría resultar en amor.",
 "portada":"https://image.tmdb.org/t/p/original/ylrSdW6fZYwaInYH6WAqvIEnSiV.jpg",
@@ -138,7 +138,7 @@
 {
 "id": "p43",
 "titulo": "Tenzing: Conquistando el Everest",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt6262770",
 "descripcion":"Un hombre determinado realiza una hazaña desafiando probabilidades casi imposibles para cumplir su sueño de ser el primero en llegar a la cima del Monte Everest.",
 "portada":"https://image.tmdb.org/t/p/original/wqLaFFN8Qd88Y5QpfvKu82Kw5iD.jpg",
@@ -153,7 +153,7 @@
 {
 "id": "p42",
 "titulo": "El camino del pequeño guerrero",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt32213169",
 "descripcion":"Un chico inseguro que sufre acoso escolar aprende a encontrar su guerrero interior con la ayuda de su tío, un Navy SEAL de élite, que utiliza su entrenamiento para guiar al joven durante el verano.",
 "portada":"https://image.tmdb.org/t/p/original/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
@@ -168,7 +168,7 @@
 {
 "id": "p41",
 "titulo": "The Mosquito Bowl: Un partido en plena guerra",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt36413910",
 "clasificacion":"+18",
 "duracion":"2h 7m",
@@ -185,7 +185,7 @@
 {
 "id": "p40",
 "titulo": "Apocalipsis Z: Nuevo Mundo",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt37522541",
 "clasificacion":"+18",
 "duracion":"1h 38m",
@@ -202,7 +202,7 @@
 {
 "id": "p39",
 "titulo": "El dia de la Revelación",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt15047880",
 "descripcion":"Si descubrieras que no estamos solos, si alguien te abriera los ojos y te lo demostrase, ¿te asustarías?",
 "portada":"https://image.tmdb.org/t/p/original/8yQ7RDPPBlHMYdIo4ihPkHkOfnY.jpg",
@@ -216,8 +216,8 @@
 },
 {
 "id": "p38",
-"titulo": ["Toda una vida en un año","Una vida en un año"],
-"tipo":"Pelicula",
+"titulo": "Toda una vida en un año",
+"tipo":"Película",
 "imdb":"tt6598238",
 "descripcion":"Una vida en un año  Un joven de 17 años descubre que su novia se está muriendo, por lo que se propone darle una vida entera, en el último año que se fue.",
 "portada":"https://image.tmdb.org/t/p/original/pe5Fvwn2lrQyPPnmbZCpbNSKazW.jpg",
@@ -232,7 +232,7 @@
 {
 "id": "p37",
 "titulo": "Scary Movie: Terroríficamente incorrecta",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt32093575",
 "descripcion":"Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el Core Four están de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
 "portada":"https://image.tmdb.org/t/p/original/cAvdDPtiuVCauhjCwqK4EX2woHL.jpg",
@@ -247,7 +247,7 @@
 {
 "id": "p36",
 "titulo": "Star Wars: The Mandalorian and Grogu",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt30825738",
 "descripcion":"Un solitario cazarrecompensas a la fuga protege a un codiciado bebé alienígena mientras evita ser capturado en una galaxia anárquica y peligrosa.",
 "portada":"https://image.tmdb.org/t/p/original/n5lgbGxEM35MvcRqJG3aqHKm3Gq.jpg",
@@ -261,8 +261,8 @@
 },
 {
 "id": "p35",
-"titulo": ["Whistle: El silbido del mal","El sonido de la muerte"],
-"tipo":"Pelicula",
+"titulo": "Whistle: El silbido del mal",
+"tipo":"Película",
 "imdb":"tt29550683",
 "descripcion":"Un grupo inadaptado de estudiantes involuntarios de secundaria tropieza con un objeto maldito, un antiguo silbato de muerte azteca. Descubren que hacer sonar el silbato y el terrorífico sonido que emite convocará a sus futuras muertes para cazarlos.",
 "portada":"https://image.tmdb.org/t/p/original/xOl91NmSdjeNXGVQQ5Sf0EyFDGU.jpg",
@@ -277,7 +277,7 @@
 {
 "id": "p34",
 "titulo": "Sangre Asesina",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt39749979",
 "duracion":"2h 7m",
 "descripcion":"Una mujer perseguida por su inusual tipo de sangre encuentra protección y amor en los brazos de un asesino letal. Juntos, luchan por sobrevivir.",
@@ -293,7 +293,7 @@
 {
 "id": "p33",
 "titulo": "El Susurro",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt35956182",
 "clasificacion":"+18",
 "descripcion":"Lucía y Adrián huyen de su padre violento a una mansión. Descubren una red de snuff y una maldición familiar.",
@@ -308,8 +308,8 @@
 },
 {
 "id": "p32",
-"titulo": ["La Momia de Lee Cronin","La posesión de la Momia"],
-"tipo":"Pelicula",
+"titulo": "La Momia de Lee Cronin",
+"tipo":"Película",
 "imdb":"tt32612507",
 "descripcion":"La joven hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia rota se sorprende cuando ella regresa con ellos, mientras lo que debería ser una reunión alegre se convierte en una pesadilla viviente.",
 "portada":"https://image.tmdb.org/t/p/original/sKYkjA9H4Qlzz5M1oqGCFVsTOfL.jpg",
@@ -324,7 +324,7 @@
 {
 "id": "p31",
 "titulo": "Mortal Kombat II",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt17490712",
 "descripcion":"Los campeones ahora acompañados por el mismísimo Johnny Cage, se enfrentan entre sí en la batalla definitiva, sangrienta y sin reglas, para derrotar el oscuro dominio de Shao Kahn, que amenaza con destruir el Reino de la Tierra y a sus defensores.",
 "portada":"https://image.tmdb.org/t/p/original/lGamD2f6xEZJSoXlntAd5wvQnWZ.jpg",
@@ -339,7 +339,7 @@
 {
 "id": "p30",
 "titulo": "Super Mario Galaxy: La película",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt28650488",
 "descripcion":"Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.",
 "portada":"https://image.tmdb.org/t/p/original/4Js0gYWxuvTN6b8iAaSF1cSQzBs.jpg",
@@ -354,7 +354,7 @@
 {
 "id": "p29",
 "titulo": "Deadpool & Wolverine",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt6263850",
 "descripcion":"Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
 "portada":"https://image.tmdb.org/t/p/original/uxBHXaoOvAwy4NpPpP7nNx2rXYQ.jpg",
@@ -369,7 +369,7 @@
 {
 "id": "p28",
 "titulo": "Super Mario Bros: La película",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt6718170",
 "descripcion":"Mientras trabaja bajo tierra para arreglar una tubería de agua, los plomeros de Brooklyn Mario y su hermano Luigi son transportados por una misteriosa tubería y llegan a un nuevo mundo mágico.",
 "portada":"https://image.tmdb.org/t/p/original/zNKs1T0VZuJiVuhuL5GSCNkGdxf.jpg",
@@ -385,7 +385,7 @@
 {
 "id": "p25",
 "titulo": "Yo soy Rocky",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt11995650",
 "descripcion":"Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
 "portada":"https://image.tmdb.org/t/p/original/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
@@ -400,7 +400,7 @@
 {
 "id": "p24",
 "titulo": "Crepúsculo",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1099212",
 "descripcion":"La joven Bella Swan siempre fue una chica muy diferente ya en sus años de niña en Phoenix. Cuando su madre se volvió a casar, la mandó a vivir con su padre, a la pequeña y lluviosa ciudad de Forks, una población sin ningún aliciente para Bella. Pero entonces conoce en el instituo al misterioso y atractivo Edward Cullen, un joven distinto a los demás que esconde un secreto.",
 "portada":"https://image.tmdb.org/t/p/original/40ollvfwHaVF85lkkg522SIl3Qc.jpg",
@@ -415,7 +415,7 @@
 {
 "id": "p24-1",
 "titulo": "Crepúsculo: Luna nueva",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1259571",
 "descripcion":"Edward Cullen decide abandonar a Bella Swan para mantenerla alejada de los peligros del mundo vampírico. Con la ayuda de Jacob Black, su amigo de la infancia y miembro de la misteriosa tribu quileute, Bella intentará superar el abandono de Edward, que la ha dejado sumida en el mayor de los desconsuelos.",
 "portada":"https://image.tmdb.org/t/p/original/l5lF8VHTO5QKObAKE3Wp2QQfGZJ.jpg",
@@ -430,7 +430,7 @@
 {
 "id": "p24-2",
 "titulo": "Crepúsculo: Eclipse",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1325004",
 "descripcion":"Bella tendrá que elegir entre Edward y Jacob. La ciudad de Seattle es devastada por una serie de misteriosos asesinatos que va en aumento, mientras una vampiresa busca venganza. Bella debe escoger entre su amor por Edward y su amistad con Jacob, consciente de que su decisión puede originar una batalla entre vampiros y licántropos.",
 "portada":"https://image.tmdb.org/t/p/original/yjfrg4H8sCst4Z5gAW0Asn7506T.jpg",
@@ -445,7 +445,7 @@
 {
 "id": "p24-3",
 "titulo": "Crepúsculo: Amanecer parte 1",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1324999",
 "descripcion":"El amor que Edward y Bella sienten el uno por el otro se sella con la celebración de una gran ceremonia organizada por Alice. Durante la luna de miel, los recién casados tienen relaciones sexuales y Bella queda embarazada. El rápido crecimiento del feto, mitad humano mitad vampiro, afecta gravemente a su salud, llevándola al borde de la muerte...",
 "portada":"https://image.tmdb.org/t/p/original/27WlKKz9f3vMr6JvSf0LDBVdtaZ.jpg",
@@ -460,7 +460,7 @@
 {
 "id": "p24-4",
 "titulo": "Crepúsculo: Amanecer parte 2",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1673434",
 "descripcion":"Tras convertirse en vampiro, Bella debe adaptarse a su nueva naturaleza. Cuando nace Renesmee, la familia Cullen tendrá que protegerse de la amenaza de los Volturi, pues existe una ley que prohíbe transformar a los niños en vampiros, ya que son difíciles de controlar y pueden provocar desastres que pongan en peligro la secreta existencia de los vampiros.",
 "portada":"https://image.tmdb.org/t/p/original/pPB3rQx0oBOmj5CHZxLWgexo5nS.jpg",
@@ -475,7 +475,7 @@
 {
 "id":"p23",
 "titulo":"Bohemian Rhapsody: La historia de Freddie Mercury",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1727824",
 "descripcion":"La historia de la legendaria banda de rock Queen y su cantante principal, Freddie Mercury, y los eventos que llevaron a su famoso concierto en Live Aid en 1985.",
 "portada":"https://image.tmdb.org/t/p/original/gk6IErM0acV6HJRwKZy8ecBoddc.jpg",
@@ -490,7 +490,7 @@
 {
 "id":"p22",
 "titulo":"Resident Evil: Noche cero",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt35538033",
 "descripcion":"Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
 "portada":"https://image.tmdb.org/t/p/original/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
@@ -505,7 +505,7 @@
 {
 "id":"p21",
 "titulo":"Clayface",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt34890576",
 "descripcion":"La estrella emergente de Hollywood Matt Hagen desciende a un horrible monstruo lleno de venganza cuando la ambición científica lo quita de su identidad y humanidad.",
 "portada":"https://image.tmdb.org/t/p/original/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -520,7 +520,7 @@
 {
 "id":"p20",
 "titulo":"Perfectos mentirosos",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt18351090",
 "clasificacion":"+14",
 "generos":["Drama", "Suspenso", "Romance"],
@@ -538,7 +538,7 @@
 {
 "id":"p19",
 "titulo":"El corazón de la bestia",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt7526136",
 "descripcion":"Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
 "portada":"https://image.tmdb.org/t/p/original/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg",
@@ -553,7 +553,7 @@
 {
 "id":"p18",
 "titulo":"Michael",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt11378946",
 "descripcion":"Michael Narra la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en un artista visionario cuya ambición creativa le impulsó a convertirse en el artista más grande del mundo.",
 "portada":"https://image.tmdb.org/t/p/original/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
@@ -568,7 +568,7 @@
 {
 "id":"p17",
 "titulo":"En ruta de Escape",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt33512134",
 "clasificacion":"PG",
 "generos":["Acción","Suspenso","Crimen"],
@@ -586,7 +586,7 @@
 {
 "id":"p16-2",
 "titulo":"Avatar: Fuego y ceniza",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1757678",
 "descripcion":"Devastados por la guerra contra la RDA y la perdida de su hijo mayor, Jake Sully y Neytiri se enfrentan a una nueva amenaza en Pandora: el pueblo de la ceniza, una violenta tribu Na'vi ávida de poder liderada por los despiadados Varang.",
 "portada":"https://image.tmdb.org/t/p/original/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
@@ -601,7 +601,7 @@
 {
 "id":"p16-1",
 "titulo":"Avatar: El sentido del agua",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1630029",
 "descripcion":"Más de una década después, los hombres del cielo regresan a Pandora. Entonces Jake Sully, Neytiri y sus hijos deciden hacer un gran sacrificio para mantener a su pueblo a salvo y seguir con vida.",
 "portada":"https://image.tmdb.org/t/p/original/ckeTumMS4G31UQ9NNkmtW2QhfMF.jpg",
@@ -616,7 +616,7 @@
 {
 "id":"p16",
 "titulo":"Avatar",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0499549",
 "descripcion":"Jake Sully, un soldado parapléjico, ha sido designado para ir a la luna Pandora, habitado por una raza de humanoides extraterrestres inteligentes llamados Los Na'vi, en una misión única a través de un avatar.",
 "portada":"https://image.tmdb.org/t/p/original/t5T3LPbLLgP2OP6kloM9p2PXpJL.jpg",
@@ -631,7 +631,7 @@
 {
 "id":"p15",
 "titulo":"Coyote vs. Acme",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1756855",
 "descripcion":"Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation.",
 "portada":"https://image.tmdb.org/t/p/original/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
@@ -646,7 +646,7 @@
 {
 "id":"p14-4",
 "titulo":"Toy Story 5",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt29355505",
 "descripcion":"Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
 "portada":"https://image.tmdb.org/t/p/original/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg",
@@ -661,7 +661,7 @@
 {
 "id":"p13",
 "titulo":"Bob Esponja: Feliz Navidad, Sr. Plankton",
-"tipo":"Pelicula",
+"tipo":"Película",
 "clasificacion":"ATP",
 "imdb":"tt44866108",
 "duracion":"45m",
@@ -678,7 +678,7 @@
 {
 "id":"p12",
 "titulo":"La caída de la Ballena",
-"tipo":"Pelicula",
+"tipo":"Película",
 "clasificacion":"PG",
 "imdb":"tt28535715",
 "duracion":"1h 45m",
@@ -695,7 +695,7 @@
 {
 "id":"p11-2",
 "titulo":"La Cenicienta 3: Un giro en el tiempo",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0465940",
 "descripcion":"Cuando la madrastra roba la varita del hada madrina y cambia la historia, Cenicienta y sus amigos ratones deberán restaurar la línea de tiempo y recuperar a su príncipe.",
 "portada":"https://image.tmdb.org/t/p/original/hnu7CGMc1zQejwjUIEGcSikdhmV.jpg",
@@ -710,7 +710,7 @@
 {
 "id":"p11-1",
 "titulo":"La Cenicienta 2: Un sueño hecho realidad",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0291082",
 "descripcion":"Jaq y Gus crean un libro de cuentos basado en tres eventos que sucedieron después de la primera película. Las historias incluyen la oposición de Cenicienta a la estricta etiqueta de la corte, que Jaq se vuelve humano por un día y la redención de Anastasia a través del amor.",
 "portada":"https://image.tmdb.org/t/p/original/eUoQl8Bhd4s5woTc35lHFijhLcW.jpg",
@@ -725,7 +725,7 @@
 {
 "id":"p11",
 "titulo":"La Cenicienta",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0042332",
 "descripcion":"Cuando la cruel madrastra de Cenicienta le impide asistir al Baile Real, recibe una ayuda inesperada de los adorables ratones Gus y Jaq, y de su Hada Madrina.",
 "portada":"https://image.tmdb.org/t/p/original/n49p85uBruSsbf84lRTQoTqoFlg.jpg",
@@ -740,7 +740,7 @@
 {
 "id":"p10",
 "titulo":"El Señor de los Anillos: El retorno del Rey",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt0167260",
 "descripcion":"Gandalf y Aragorn lideran el Mundo de los Hombres contra el ejército de Sauron para apartar su mirada de Frodo y Sam mientras se acercan al Monte Perdición con el Anillo Úneo.",
 "portada":"https://image.tmdb.org/t/p/original/3aDeagIbeZTOItteOsmOYxGeUJF.jpg",
@@ -755,7 +755,7 @@
 {
 "id":"p9",
 "titulo":"Dragon Ball Z: La batalla de los Dioses",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt2263944",
 "descripcion":"Los luchadores Z deben enfrentarse a Beerus, el Dios de la Destrucción, pero sólo un Dios puede luchar contra otro Dios, y ninguno de ellos lo es.",
 "portada":"https://image.tmdb.org/t/p/original/cIyPFIeSKNTiWU9Zny0c0IVPQRY.jpg",
@@ -770,7 +770,7 @@
 {
 "id":"p8",
 "titulo":"Moana",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt27419466",
 "descripcion":"Moana que quiere ser una viajera marinera. Cuando su isla natal se ve amenazada, Moana debe adentrarse en el mar junto a un semidiós llamado Maui para salvar a su pueblo.",
 "portada":"https://image.tmdb.org/t/p/original/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
@@ -785,7 +785,7 @@
 {
 "id":"p7",
 "titulo":"Evil Dead: En llamas",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt31170389",
 "descripcion":"Tras la muerte de su esposo, una mujer busca consuelo en sus suegros. A medida que uno a uno se transforman en muertos vivientes, descubre que los votos que hizo en vida perduran incluso en la muerte.",
 "portada":"https://image.tmdb.org/t/p/original/yOvC4fZpm8RovEYii4AVg197ROg.jpg",
@@ -800,7 +800,7 @@
 {
 "id":"p6-4",
 "titulo":"Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt10545296",
 "descripcion":"Años antes de convertirse en el tiránico Presidente de Panem, el joven Snow se sorprende cuando es asignado como mentor de Lucy Gray Baird, la niña tributo del empobrecido Distrito 12. La carrera de Snow y Lucy Gray para sobrevivir revelerá quién es un pájaro cantor, y quién es una víbora.",
 "portada":"https://image.tmdb.org/t/p/original/z9oNYBLNa6f4MyLIkihlDSi1hxe.jpg",
@@ -815,7 +815,7 @@
 {
 "id":"p6-3",
 "titulo":"Los Juegos del Hambre: Sinsajo parte 2",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1951266",
 "descripcion":"Katniss y sus amigos emprenden una misión con la unidad del Distrito 13, en la que arriesgan sus vidas para liberar a los ciudadanos de Panem y orquestan un intento de asesinato del presidente Snow, cada vez más obsesionado con destruirla.",
 "portada":"https://image.tmdb.org/t/p/original/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
@@ -830,7 +830,7 @@
 {
 "id":"p6-2",
 "titulo":"Los Juegos del Hambre: Sinsajo parte 1",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1951265",
 "descripcion":"Katniss Everdeen en el Distrito 13 tras, literalmente, destrozar los juegos para siempre. Bajo el liderazgo de la Presidenta Coin y contando con las advertencias de los amigos en quien confía, Katniss expande sus alas al tiempo que lucha por salvar a Peeta y a una nación conmovida por su coraje.",
 "portada":"https://image.tmdb.org/t/p/original/k3g58cX7u0m6z10w8LmQecTf6qc.jpg",
@@ -845,7 +845,7 @@
 {
 "id":"p6-1",
 "titulo":"Los Juegos del Hambre: En llamas",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1951264",
 "descripcion":"Katniss Everdeen y Peeta Mellark se convierten en objetivo del Capitol cuando su victoria en los 74 Juegos de Hambre da comienzo a una rebelión en los distritos de Panem.",
 "portada":"https://image.tmdb.org/t/p/original/290CyZsscncYKPwRv32PzpdcAZG.jpg",
@@ -860,7 +860,7 @@
 {
 "id":"p6",
 "titulo":"Los Juegos del Hambre",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt1392170",
 "descripcion":"Katniss Everdeen toma voluntariamente el lugar de su hermana menor en los Juegos del Hambre: una competencia televisada en la que dos adolescentes de cada uno de los doce Distritos de Panem son elegidos al azar para luchar a muerte.",
 "portada":"https://image.tmdb.org/t/p/original/jJUB1AXsHTZoGyN7CIagZh9JwiN.jpg",
@@ -875,7 +875,7 @@
 {
 "id":"p5",
 "titulo":"Hazme el Favor",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt15671028",
 "descripcion":"A punto de perder la casa en la que creció, Maddie descubre un intrigante anuncio clasificado de un trabajo: padres helicóptero millonarios buscan a alguien para poder “salir” con su hijo introvertido de 19 años, Percy, antes de que se vaya a la universidad. Para su sorpresa, Maddie, pronto descubre que el extraño Percy no es una cosa segura.",
 "portada":"https://image.tmdb.org/t/p/original/aUtjDS46VWJm6Tc3Bsk7BAJBwFN.jpg",
@@ -890,7 +890,7 @@
 {
 "id":"p4",
 "titulo":"La Odisea",
-"tipo":"Pelicula",
+"tipo":"Película",
 "imdb":"tt33764258",
 "descripcion":"Tras la guerra de Troya, el héroe griego Odiseo regresa a Ítaca, Grecia, enfrentándose a figuras de la mitología griega como el Cíclope Polifemo, las Sirenas y Calipso.",
 "portada":"https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
@@ -1020,8 +1020,7 @@
 "logo":"",
 "opciones":[{"nombre":"LA HD","url":"https://la18hd.su/vivo/canales.php?stream=espn"}]}
 
-],
-
+]
 
 
 "especiales": [
@@ -1038,7 +1037,7 @@
       "posicion": 3
     },
     {
-      "id": "24",
+      "id": "p24",
       "titulo": "Empecemos por la eternidad",
       "fondo": "https://image.tmdb.org/t/p/original/qQKz8mPZ1yGyEi5004GT3qOoZDW.jpg",
       "posicion": 5

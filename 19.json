@@ -381,8 +381,24 @@
 "destacado":false,
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-51n3og15gi9x.html"}]
 },
+
 {
-"id": "p27",
+"id": "p25",
+"titulo": "Yo soy Rocky",
+"tipo":"Pelicula",
+"imdb":"tt11995650",
+"descripcion":"Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
+"portada":"https://image.tmdb.org/t/p/original/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/kajATKEyoFRGeSRg1NnysHasHXb.jpg",
+"logo":"https://image.tmdb.org/t/p/original/rwZADLiG0z0pzolaEvvM7qQjwYH.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-d6hjaoav3f07.html"}]
+},
+{
+"id": "p24",
 "titulo": "Crepúsculo",
 "tipo":"Pelicula",
 "imdb":"tt1099212",
@@ -397,7 +413,7 @@
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-3h7xk8v3ycbm.html"}]
 },
 {
-"id": "p26",
+"id": "p24-1",
 "titulo": "Crepúsculo: Luna nueva",
 "tipo":"Pelicula",
 "imdb":"tt1259571",
@@ -412,7 +428,7 @@
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-8n28yt59texe.html"}]
 },
 {
-"id": "p25",
+"id": "p24-2",
 "titulo": "Crepúsculo: Eclipse",
 "tipo":"Pelicula",
 "imdb":"tt1325004",
@@ -427,22 +443,7 @@
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-sugd2v9f8dkd.html"}]
 },
 {
-"id": "p24-1",
-"titulo": "Crepúsculo: Amanecer parte 2",
-"tipo":"Pelicula",
-"imdb":"tt1673434",
-"descripcion":"Tras convertirse en vampiro, Bella debe adaptarse a su nueva naturaleza. Cuando nace Renesmee, la familia Cullen tendrá que protegerse de la amenaza de los Volturi, pues existe una ley que prohíbe transformar a los niños en vampiros, ya que son difíciles de controlar y pueden provocar desastres que pongan en peligro la secreta existencia de los vampiros.",
-"portada":"https://image.tmdb.org/t/p/original/pPB3rQx0oBOmj5CHZxLWgexo5nS.jpg",
-"fondo":"https://image.tmdb.org/t/p/original/Wgmqs5ylbHPNYWtAdF2uODHbSu.jpg",
-"logo":"https://image.tmdb.org/t/p/original/r3NbiJHJPoZH8h3k7aBzNfaJiTQ.png",
-"color":"",
-"preview":"",
-"extra":false,
-"destacado":false,
-"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-d8pblodfnu18.html"}]
-},
-{
-"id": "p24",
+"id": "p24-3",
 "titulo": "Crepúsculo: Amanecer parte 1",
 "tipo":"Pelicula",
 "imdb":"tt1324999",
@@ -455,6 +456,21 @@
 "extra":false,
 "destacado":false,
 "opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-613kxvyvm3vq.html"}]
+},
+{
+"id": "p24-4",
+"titulo": "Crepúsculo: Amanecer parte 2",
+"tipo":"Pelicula",
+"imdb":"tt1673434",
+"descripcion":"Tras convertirse en vampiro, Bella debe adaptarse a su nueva naturaleza. Cuando nace Renesmee, la familia Cullen tendrá que protegerse de la amenaza de los Volturi, pues existe una ley que prohíbe transformar a los niños en vampiros, ya que son difíciles de controlar y pueden provocar desastres que pongan en peligro la secreta existencia de los vampiros.",
+"portada":"https://image.tmdb.org/t/p/original/pPB3rQx0oBOmj5CHZxLWgexo5nS.jpg",
+"fondo":"https://image.tmdb.org/t/p/original/Wgmqs5ylbHPNYWtAdF2uODHbSu.jpg",
+"logo":"https://image.tmdb.org/t/p/original/r3NbiJHJPoZH8h3k7aBzNfaJiTQ.png",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-d8pblodfnu18.html"}]
 },
 {
 "id":"p23",
@@ -1018,9 +1034,16 @@
     {
       "id": "p6",
       "titulo": "La cruda realidad de ganar",
-      "fondo": "https://image.tmdb.org/t/p/original/5IXTy4kXEtVfPih9DuVqJXOn9qA.jpg",
+      "fondo": "https://image.tmdb.org/t/p/original/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "posicion": 3
+    },
+    {
+      "id": "24",
+      "titulo": "Empecemos por la eternidad",
+      "fondo": "https://image.tmdb.org/t/p/original/qQKz8mPZ1yGyEi5004GT3qOoZDW.jpg",
+      "posicion": 5
     }
+    
   ]
 
 

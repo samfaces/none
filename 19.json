@@ -1,5 +1,20 @@
 {"items":[
 {
+"id": "p49",
+"titulo": "Street Fighter",
+"tipo":"Película",
+"imdb":"tt27419420",
+"descripcion":"",
+"portada":"https://image.tmdb.org/t/p/original/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+"fondo":"",
+"logo":"",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-79bv33bvsqfr.html"}]
+},
+{
 "id": "p48",
 "titulo": "Street Fighter",
 "tipo":"Película",

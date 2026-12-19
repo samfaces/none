@@ -1013,12 +1013,12 @@
       "id": "p47",
       "titulo": "!Solo un Prime puede vencer!",
       "fondo": "https://image.tmdb.org/t/p/original/iYUqvX7izOadcByKoHCL2RHQVR.jpg",
-      "posicion": 2
+      "posicion": 1
     },
     {
-      "id": "P1",
-      "titulo": "Películas Premium",
-      "fondo": "#1a1a2e",
+      "id": "p6",
+      "titulo": "La cruda realidad de ganar",
+      "fondo": "https://image.tmdb.org/t/p/original/5IXTy4kXEtVfPih9DuVqJXOn9qA.jpg",
       "posicion": 3
     }
   ]

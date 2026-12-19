@@ -1,5 +1,20 @@
 {"items":[
 {
+"id": "p48",
+"titulo": "Street Fighter",
+"tipo":"Película",
+"imdb":"tt27419420",
+"descripcion":"",
+"portada":"https://image.tmdb.org/t/p/original/7kSmC6A6BYkb28VpF84reoCbVjw.jpg",
+"fondo":"",
+"logo":"",
+"color":"",
+"preview":"",
+"extra":false,
+"destacado":false,
+"opciones": [{"nombre":"OPHD","url":"https://vimeos.net/embed-wsicrksh3kzw.html"}]
+},
+{
 "id": "p47-5",
 "titulo": "Transformers: El despertar de las bestias",
 "tipo":"Película",

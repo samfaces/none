@@ -1010,10 +1010,10 @@
 
 "especiales": [
     {
-      "id": "ES1",
-      "titulo": "Especial ES1",
-      "fondo": "https://tu-imagen-de-fondo.jpg",
-      "posicion": 1
+      "id": "p47",
+      "titulo": "Especial Robotico",
+      "fondo": "https://image.tmdb.org/t/p/original/iYUqvX7izOadcByKoHCL2RHQVR.jpg",
+      "posicion": 2
     },
     {
       "id": "P1",
